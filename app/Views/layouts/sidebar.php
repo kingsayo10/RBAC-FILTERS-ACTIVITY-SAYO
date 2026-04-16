@@ -110,8 +110,16 @@
                 <a class="sidebar-link" href="<?= base_url('students') ?>">
                      <i class="align-middle" data-feather="users"></i> <span class="align-middle">Students</span>
                 </a>
+            
             </li>
             <?php endif; ?>
+
+              <li class="sidebar-item <?= ($segment == 'api-test') ? 'active' : ''; ?>">
+                    <a class="sidebar-link" href="<?= base_url('api-test'); ?>" style="margin-left:-8px">
+                        <span class="align-middle">API Test</span>
+                    </a>
+                </li>
+
 
         </ul>
     </div>
